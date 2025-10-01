@@ -1,0 +1,148 @@
+
+@keyframes color-left{
+    10% {background-color: linear-gradient(
+        90deg,
+        #9dd437 0%
+        rgb(61, 117, 29) 5%
+    )}
+    10% {background-color: linear-gradient(
+        90deg,
+        #9dd437 0%
+        rgb(61, 117, 29) 10%
+    )}
+    15% {background-color: linear-gradient(
+        90deg,
+        #9dd437 0%
+        rgb(61, 117, 29) 15%
+    )}
+    20% {background-color: linear-gradient(
+        90deg,
+        #9dd437 0%
+        rgb(61, 117, 29) 20%
+    )}
+    25% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 25%
+    )}
+    30% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 30%
+    )}
+    35% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 35%
+    )}
+    40% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 40%
+    )}
+    45% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 45%
+    )}
+    50% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 50%
+    )}
+    55% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 55%
+    )}
+    60% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 60%
+    )}
+    65% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 65%
+    )}
+    70% {background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 70%
+    )}
+    
+}
+@keyframes slide-left{
+    0% {color:rgba(255, 255, 255, 0)}
+    0%{transform:translateX(50%)}
+    100%{transform:translateX(0%)}
+}
+
+@keyframes slide-left2{
+    0% {color:rgba(255, 255, 255, 0)}
+    0% {background-color:rgba(255, 255, 255, 0)}    
+}
+@keyframes slide-down{
+    0% {color:rgba(255, 255, 255, 0)}
+    0% {background-color:rgba(255, 255, 255, 0)}
+    0%{transform:translateY(-100%)}
+    100%{transform: translateY(0%);}
+}
+
+
+@keyframes slide-rigth{
+    0% {color:rgba(255, 255, 255, 0)}
+    0%{transform:translateX(-1200%)}
+    80%{transform:translateX(50%)}
+    100%{transform:translateX(0%)}
+
+}
+
+.ordenar:hover,.btn-c:hover, #cantidad:hover{
+    animation: color-left 0.25s ease-out both;
+    background: linear-gradient(
+        90deg,
+        #9dd437ad 0%,
+        rgb(61, 117, 29) 70%
+    );  
+    
+}
+
+p{
+    animation: slide-left 1.5s;
+}
+.form_M.active, .Data.active{
+    opacity: 1;
+    transform: translateX(0);
+    animation: slide-left2 2s ease-out both;
+}
+.nav-menu.active{
+    border: solid black 1px;
+    background: linear-gradient(
+        90deg,
+        #9dd437 0%,
+        rgb(61, 117, 29) 70%
+    );
+    z-index: 9999;
+    position: fixed;
+    left: 0%;
+    text-align: center;
+    animation: slide-down 0.5s ease-out both;
+}
+.menu.active,.fond2.active{
+    height: 1000%;
+    top: 100%;
+}
+
+@media screen and (max-width: 750px){
+    @keyframes slide-rigth{
+        0% {color:rgba(255, 255, 255, 0)}
+        0%{transform:translateX(-800%)}
+        80%{transform:translateX(50%)}
+        100%{transform:translateX(0%)}
+    
+    }
+    .M_services{
+        animation: slide-rigth 4s ease-out;
+    }
+}
